@@ -14,3 +14,16 @@ VITE_API_URL=https://events-api.events-portal.workers.dev
 paigalda sõltuvused
 
 käivita arendusserver 
+
+
+
+
+## Algseis ja esimene katse
+
+Varem kasutasin sündmusteportaalis tavalist CSS-i ning rakenduse stiilid paiknesid failis `src/index.css`.
+
+Valisin katsetamiseks Tailwind CSS 4.
+
+Lõin eraldi haru `styling-experiment`, et olemasolev töötav sündmusteportaal jääks katsetamise ajal puutumata.
+
+Esimeses katses otsustasin Tailwindi Preflighti mitte kasutada, sest see võib muuta olemasolevate HTML-elementide vaikimisi kujundust. Soovin stiilida komponente järk-järgult, säilitades samal ajal olemasoleva haldusvaate ja teemavahetuse toimimise.
