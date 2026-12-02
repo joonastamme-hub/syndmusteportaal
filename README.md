@@ -27,3 +27,10 @@ Valisin katsetamiseks Tailwind CSS 4.
 Lõin eraldi haru `styling-experiment`, et olemasolev töötav sündmusteportaal jääks katsetamise ajal puutumata.
 
 Esimeses katses otsustasin Tailwindi Preflighti mitte kasutada, sest see võib muuta olemasolevate HTML-elementide vaikimisi kujundust. Soovin stiilida komponente järk-järgult, säilitades samal ajal olemasoleva haldusvaate ja teemavahetuse toimimise.
+
+### Katse 2 - PageHeaderi stiilimine
+
+Esimese komponendina valisin `PageHeader`-i. Lisasin olemasolevale komponendile Tailwindi utility-klassid, millega määrasin teksti suuruse, vahekaugused, ümarad nurgad ja navigatsiooni paigutuse.
+
+Katsetasin ka Tailwindi responsiivset `sm:` prefiksit, mis võimaldab määrata erinevad stiilid sõltuvalt ekraani laiusest.
+
