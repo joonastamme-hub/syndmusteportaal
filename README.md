@@ -34,3 +34,12 @@ Esimese komponendina valisin `PageHeader`-i. Lisasin olemasolevale komponendile 
 
 Katsetasin ka Tailwindi responsiivset `sm:` prefiksit, mis võimaldab määrata erinevad stiilid sõltuvalt ekraani laiusest.
 
+
+
+### Katse 3 - Tailwindi sidumine olemasoleva teemavahetusega
+
+Minu rakenduses kasutatakse heleda ja tumeda teema määramiseks klasse `theme-light` ja `theme-dark`. Tailwind lähtub vaikimisi operatsioonisüsteemi värviteema eelistusest, mistõttu sidusin Tailwindi `dark:` variandi olemasoleva `theme-dark` klassiga direktiivi `@custom-variant` abil.
+
+Selle lahendusega ei pidanud ma Reacti teemavahetuse loogikat ümber kirjutama.
+
+Eemaldasin PageHeader komponendist varasemad `page-header` ja `site-nav` klassid ning asendasin nende ülesanded Tailwindi utility-klassidega. Vanad CSS-reeglid jätsin esialgu alles, et vältida teiste komponentide tahtmatut mõjutamist.
